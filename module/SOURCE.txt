@@ -1,0 +1,2 @@
+ViceLAN-08A-Receiver.asi is built from source/pc-module.
+ViceLAN-08A-Receiver.asi.original is the unmodified module of ViceLAN 0.4.0 (GPL-3.0).
